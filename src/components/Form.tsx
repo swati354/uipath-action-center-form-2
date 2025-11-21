@@ -1,6 +1,5 @@
 import { useState, useEffect, ChangeEvent, FormEvent, KeyboardEvent } from 'react';
 import './Form.css';
-import loanImage from '../assets/april.png';
 import sdk, { initializeSdk } from '../uipath';
 import { resolveAssetUrl } from './utils';
 
