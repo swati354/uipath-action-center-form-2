@@ -78,7 +78,10 @@ function updateWranglerJsonc() {
 
 function runSetupCommands() {
     const commands = [
-    "bun add vite-plugin-node-polyfills"
+    "bun add vite-plugin-node-polyfills",
+    "bun add uipath-sdk",
+    "bun add buffer@^6.0.3",
+    "bun add -D vite-plugin-node-polyfills@^0.24.0"
 ];
     
     if (commands.length === 0) {
